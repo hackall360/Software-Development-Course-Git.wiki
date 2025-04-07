@@ -6,22 +6,27 @@ We’ll create a feature branch, add an About page (about.html), merge it into d
 ## Step 1: Create a Feature Branch
 Make sure you’re on develop:
 
-**git checkout develop**
+```txt
+git checkout develop
+```
 
 Create a new branch:
 
-**git checkout -b feature/add-about-page**
+```txt
+git checkout -b feature/add-about-page
+```
 
 You’ll see:
 
-**Switched to a new branch 'feature/add-about-page'**
+`Switched to a new branch 'feature/add-about-page'`
 
 We branch from develop to keep main stable.
 
 ## Step 2: Add the About Page
 Create about.html with this code:
 
-**<!DOCTYPE html>  
+```html
+<!DOCTYPE html>  
 <html lang="en">  
 <head>  
     <meta charset="UTF-8">  
@@ -41,74 +46,95 @@ Create about.html with this code:
         <p>Hi, I'm Sponge! This is my portfolio.</p>  
     </main>  
 </body>  
-</html>**
+</html>
+```
 
 Update the <nav> in index.html:
 
-**<nav>  
+```html
+<nav>  
     <a href="index.html">Home</a>  
     <a href="about.html">About</a>  
-</nav>**
+</nav>
+```
 
-Test it in your browser—click the ‘About’ link to see the new page. Commit the changes:
+Test it in your browser—click the `About` link to see the new page. Commit the changes:
 
-**git add .  
-git commit -m "Add about page and update nav"**
+```txt
+git add .  
+git commit -m "Add about page and update nav"
+```
 
 ## Step 3: Create a Merge Conflict (Intentional Mistake)
 Switch to develop:
 
-**git checkout develop**
+```txt
+git checkout develop
+```
 
 Edit index.html to add a ‘Contact’ link:
 
-**<nav>  
+```html
+<nav>  
     <a href="index.html">Home</a>  
     <a href="contact.html">Contact</a>  
-</nav>**
+</nav>
+```
 
 Commit this:
 
-**git add index.html  
-git commit -m "Add contact link to nav (for conflict)"**
+```txt
+git add index.html  
+git commit -m "Add contact link to nav (for conflict)"
+```
 
 ## Step 4: Merge into develop
 Try merging:
 
-**git merge feature/add-about-page**
+```txt
+git merge feature/add-about-page
+```
 
 You’ll see a conflict:
 
-**CONFLICT (content): Merge conflict in index.html**
+`CONFLICT (content): Merge conflict in index.html`
 
 Open index.html—you’ll see conflict markers:
 
-**<nav>  
+```txt
+<nav>  
     <a href="index.html">Home</a>  
 <<<<<<< HEAD  
     <a href="contact.html">Contact</a>  
 =======  
     <a href="about.html">About</a>  
 >>>>>>> feature/add-about-page  
-</nav>**
+</nav>
+```
 
 Resolve it by combining both links:
 
-**<nav>  
+```html
+<nav>  
     <a href="index.html">Home</a>  
     <a href="about.html">About</a>  
     <a href="contact.html">Contact</a>  
-</nav>**
+</nav>
+```
 
 Finish the merge:
 
-**git add index.html  
-git commit**
+```txt
+git add index.html  
+git commit
+```
 
 ## Step 5: Push to Remote
 Push the updated develop branch:
 
-**git push origin develop**
+```txt
+git push origin develop
+```
 
 ## Why This Matters
 Feature branches isolate work, preventing unstable code from reaching main. Merging into develop ensures all features are integrated and tested together.
