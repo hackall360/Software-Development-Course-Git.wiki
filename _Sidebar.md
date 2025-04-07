@@ -1,4 +1,4 @@
-[Home](#)
+[Home](home)
 # **Courses**
 ## Git Flow
 Lesson 1: [Setting Up the Repo](Lesson-1-Setting-Up-the-Repo)
