@@ -1,4 +1,4 @@
-[Home](/)
+[Home](https://github.com/hackall360/Software-Development-Course-Git/wiki)
 # **Courses**
 ## Git Flow
 Lesson 1: [Setting Up the Repo](Lesson-1-Setting-Up-the-Repo)
