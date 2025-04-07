@@ -1,8 +1,6 @@
 # Welcome to the Software Development Course Series by SpongeBong (hackall360)!
 # Series - Git Flow and using git in real-world applications
 
-***
-
 ## What is this series?
 This is a series about learning the Git Flow -- Also called the Git Development Flow, Git Work cycle, and some other names. This is a fairly simple course, that should help you learn how to properly version your code, keep copies of your code, make changes to your code without breaking your code, and help keep a proper workflow consistently throughout programing anything you work on.
 
